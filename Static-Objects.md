@@ -1,4 +1,4 @@
-Static Objects are entities that do not move. There are four different static objects, that have different functionality within the game.
+Static Objects are Game Objects that do not move. There are four different static objects, that have different functionality within the game.
 
 The Wall:
 This static object will block the player, and any projectile from passing through. If a player collides with the wall, the "playerCollisionTest" method will prevent him from moving any further. If a projectile collides with a wall, it will be flagged for destruction on next update.

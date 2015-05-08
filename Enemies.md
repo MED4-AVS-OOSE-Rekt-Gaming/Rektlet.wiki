@@ -1,3 +1,5 @@
+Grunt, Ghost extends [Unit](https://github.com/MED4-AVS-OOSE-Rekt-Gaming/Rektlet/wiki/Unit)
+
 The enemies are Units which will hurt the player if they collide with him. Enemies will lose health if they get hit by a projectile, if an enemy reaches 0 health, they will die, and be removed from the game by the GameManager.
 The current enemies are:
 

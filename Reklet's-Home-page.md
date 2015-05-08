@@ -4,7 +4,9 @@ Rektlet is a game inspired by the classic NES / Arcade game Gauntlet.
 The controls are as following:
 
 W/A/S/D: Up/Left/Down/Right
+
 Space: Shoot
+
 R: Restart Game
 
 Rektlet differs from the original Gauntlet in some crucial ways:

@@ -6,6 +6,6 @@ Units contain a sprite for every one of the eight movement directions, a boolean
 A Unit can use the 'Move' method to change position.
 
 Objects that extends 'Unit' are:
-
-
+[Grunt](https://github.com/MED4-AVS-OOSE-Rekt-Gaming/Rektlet/wiki/Enemies)
+[Ghost](https://github.com/MED4-AVS-OOSE-Rekt-Gaming/Rektlet/wiki/Enemies)
  

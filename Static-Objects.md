@@ -1,3 +1,5 @@
+StaticObject extends [GameObject](https://github.com/MED4-AVS-OOSE-Rekt-Gaming/Rektlet/wiki/Game-Object)
+
 Static Objects are Game Objects that do not move. There are four different static objects, that have different functionality within the game.
 
 The Wall:

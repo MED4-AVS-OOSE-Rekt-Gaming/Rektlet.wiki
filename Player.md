@@ -1,6 +1,6 @@
 ## The Player class
 
-This class extends Unit as is an entity that the user can control through the inputs.
+This class extends Unit as is an entity that the user can control through the inputs which is taken from the GameManager.
 
 W = Up
 

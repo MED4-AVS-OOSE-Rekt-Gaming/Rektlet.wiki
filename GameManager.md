@@ -9,6 +9,7 @@ Calculating if the player or an enemy has collided with something. In the case o
 
 **projectileHandling**
 Manages projectile movement, and causes projectiles to collide with enemies and walls. If a projectile collides with anything, it will be flagged for removal. If it collides with an enemy, the enemy will lose health.
+This also ensures that a projectile will be removed if it goes off-screen.
 
 **deathHandling**
 This method will remove any enemy that has reached 0 health, and thereby the has the 'isDead' boolean set to true. It will give points for each enemy removed. Furthermore, deathHandling will check if the player is dead, and if this is the case, it will change the game state to 1.
